@@ -1,8 +1,12 @@
 # 链接健康状态
 
-最近检查：2026-12-12 18:31:19 (UTC+8)
+最近检查：2026-12-13 16:34:43 (UTC+8)
 
-配置文件引用的远程资源：**69** 个，可用 **69** 个，失效 **0** 个。
+配置文件引用的远程资源：**69** 个，可用 **68** 个，失效 **1** 个。
+
+## ❌ 失效链接
+
+- `404` https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/weibo.snippet
 
 ## 合并规则
 
@@ -99,7 +103,7 @@
 - ✅ https://raw.githubusercontent.com/app2smile/rules/master/module/spotify.conf
 - ✅ https://raw.githubusercontent.com/deezertidal/QuantumultX-Rewrite/master/rewrite/htjzb.conf
 - ✅ https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet
-- ✅ https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/weibo.snippet
+- ❌ https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/weibo.snippet
 - ✅ https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/YoutubeAds.conf
 - ✅ https://raw.githubusercontent.com/app2smile/rules/master/module/bilibili-qx.conf
 - ✅ https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/AmapAds.conf
